@@ -1,0 +1,34 @@
+2026-04-05 21:55:11,065 - INFO - [*] Whitelist loaded: {'192.168.10.20', '192.168.10.50', '192.168.10.1'}
+2026-04-05 21:55:11,067 - INFO - [*] PHANTOM IDS v3 — 60-feature pipeline + DoS detection
+2026-04-05 21:55:11,067 - INFO - [*] Interface : eth1
+2026-04-05 21:55:11,067 - INFO - [*] Workers   : 4
+2026-04-05 21:55:11,067 - INFO - [*] Detectors : ENTROPY_DROP, BURST_FLOOD, SYN_IMBALANCE
+2026-04-05 21:55:11,067 - INFO - [*] Whitelist : {'192.168.10.20', '192.168.10.50', '192.168.10.1'}
+2026-04-05 21:55:11,067 - INFO - [*] Features  : 50 ML columns
+2026-04-05 21:55:11,072 - INFO - [*] Worker 0 started — PID 28379
+2026-04-05 21:55:11,075 - INFO - [Worker 0] Started — PID 28379 — mode: LIVE
+2026-04-05 21:55:11,076 - INFO - [*] Worker 1 started — PID 28380
+2026-04-05 21:55:11,079 - INFO - [Worker 1] Started — PID 28380 — mode: LIVE
+2026-04-05 21:55:11,080 - INFO - [*] Worker 2 started — PID 28381
+2026-04-05 21:55:11,081 - INFO - [Worker 2] Started — PID 28381 — mode: LIVE
+2026-04-05 21:55:11,083 - INFO - [*] Worker 3 started — PID 28382
+2026-04-05 21:55:11,084 - INFO - [Capture] Sniffing on eth1 — ALL protocols + DoS detection
+2026-04-05 21:55:11,085 - INFO - [Worker 3] Started — PID 28382 — mode: LIVE
+2026-04-05 21:56:55,365 - INFO - [Worker 0] Saved 1 flows (total: 1)
+2026-04-05 21:57:04,348 - INFO - [Worker 0] Saved 1 flows (total: 2)
+2026-04-05 21:57:12,365 - INFO - [Worker 0] Saved 1 flows (total: 3)
+2026-04-05 21:57:20,384 - INFO - [Worker 0] Saved 1 flows (total: 4)
+2026-04-05 21:57:28,397 - INFO - [Worker 0] Saved 1 flows (total: 5)
+2026-04-05 21:58:09,257 - INFO - [Worker 3] Saved 2 flows (total: 2)
+2026-04-05 21:58:17,417 - INFO - [Worker 0] Saved 2 flows (total: 7)
+2026-04-05 22:00:02,012 - INFO - [Worker 2] Saved 2 flows (total: 2)
+2026-04-05 22:00:50,599 - INFO - [Worker 2] Saved 26 flows (total: 28)
+2026-04-05 22:00:50,606 - INFO - [Worker 0] Saved 33 flows (total: 40)
+2026-04-05 22:00:50,607 - INFO - [Worker 3] Saved 40 flows (total: 42)
+2026-04-05 22:00:50,620 - INFO - [Worker 1] Saved 32 flows (total: 32)
+2026-04-05 22:00:58,670 - INFO - [Worker 0] Saved 2 flows (total: 42)
+2026-04-05 22:03:14,939 - INFO - [Worker 0] Saved 2 flows (total: 44)
+2026-04-05 22:03:15,038 - INFO - [Worker 3] Saved 2 flows (total: 44)
+2026-04-05 22:03:23,373 - INFO - [Worker 2] Saved 2 flows (total: 30)
+2026-04-05 22:03:23,438 - INFO - [Worker 0] Saved 2 flows (total: 46)
+2026-04-05 22:03:32,273 - INFO - [Worker 0] Saved 4 flows (total: 50)

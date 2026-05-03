@@ -1,0 +1,25 @@
+2026-04-03 12:46:09,951 - INFO - [*] Whitelist loaded: {'192.168.10.50', '192.168.10.20', '192.168.10.1'}
+2026-04-03 12:46:09,952 - INFO - [*] PHANTOM IDS v3 — 60-feature pipeline + DoS detection
+2026-04-03 12:46:09,952 - INFO - [*] Interface : eth1
+2026-04-03 12:46:09,952 - INFO - [*] Workers   : 4
+2026-04-03 12:46:09,952 - INFO - [*] Detectors : ENTROPY_DROP, BURST_FLOOD, SYN_IMBALANCE
+2026-04-03 12:46:09,952 - INFO - [*] Whitelist : {'192.168.10.50', '192.168.10.20', '192.168.10.1'}
+2026-04-03 12:46:09,952 - INFO - [*] Features  : 50 ML columns
+2026-04-03 12:46:09,956 - INFO - [*] Worker 0 started — PID 64470
+2026-04-03 12:46:09,957 - INFO - [Worker 0] Started — PID 64470 — mode: LIVE
+2026-04-03 12:46:09,958 - INFO - [*] Worker 1 started — PID 64471
+2026-04-03 12:46:09,959 - INFO - [Worker 1] Started — PID 64471 — mode: LIVE
+2026-04-03 12:46:09,961 - INFO - [*] Worker 2 started — PID 64472
+2026-04-03 12:46:09,962 - INFO - [Worker 2] Started — PID 64472 — mode: LIVE
+2026-04-03 12:46:09,963 - INFO - [*] Worker 3 started — PID 64473
+2026-04-03 12:46:09,963 - INFO - [Capture] Sniffing on eth1 — ALL protocols + DoS detection
+2026-04-03 12:46:09,964 - INFO - [Worker 3] Started — PID 64473 — mode: LIVE
+2026-04-03 12:49:26,168 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 12:49:26,168 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 12:49:26,168 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 12:49:26,168 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 12:49:26,168 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 12:49:29,169 - INFO - [*] IDS stopped cleanly.
+2026-04-03 12:49:29,169 - INFO - [*] IDS stopped cleanly.
+2026-04-03 12:49:29,169 - INFO - [*] IDS stopped cleanly.
+2026-04-03 12:49:29,169 - INFO - [*] IDS stopped cleanly.

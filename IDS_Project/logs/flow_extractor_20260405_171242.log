@@ -1,0 +1,16 @@
+2026-04-05 17:12:42,513 - INFO - [*] Whitelist loaded: {'192.168.10.20', '192.168.10.50', '192.168.10.1'}
+2026-04-05 17:12:42,514 - INFO - [*] PHANTOM IDS v3 — 60-feature pipeline + DoS detection
+2026-04-05 17:12:42,514 - INFO - [*] Interface : eth1
+2026-04-05 17:12:42,514 - INFO - [*] Workers   : 4
+2026-04-05 17:12:42,514 - INFO - [*] Detectors : ENTROPY_DROP, BURST_FLOOD, SYN_IMBALANCE
+2026-04-05 17:12:42,514 - INFO - [*] Whitelist : {'192.168.10.20', '192.168.10.50', '192.168.10.1'}
+2026-04-05 17:12:42,514 - INFO - [*] Features  : 50 ML columns
+2026-04-05 17:12:42,521 - INFO - [Worker 0] Started — PID 39212 — mode: LIVE
+2026-04-05 17:12:42,521 - INFO - [*] Worker 0 started — PID 39212
+2026-04-05 17:12:42,525 - INFO - [Worker 1] Started — PID 39213 — mode: LIVE
+2026-04-05 17:12:42,525 - INFO - [*] Worker 1 started — PID 39213
+2026-04-05 17:12:42,530 - INFO - [*] Worker 2 started — PID 39214
+2026-04-05 17:12:42,532 - INFO - [Worker 2] Started — PID 39214 — mode: LIVE
+2026-04-05 17:12:42,535 - INFO - [*] Worker 3 started — PID 39215
+2026-04-05 17:12:42,535 - INFO - [Worker 3] Started — PID 39215 — mode: LIVE
+2026-04-05 17:12:42,536 - INFO - [Capture] Sniffing on eth1 — ALL protocols + DoS detection

@@ -1,0 +1,68 @@
+2026-04-03 12:58:01,550 - INFO - [*] Whitelist loaded: {'192.168.10.50', '192.168.10.20', '192.168.10.1'}
+2026-04-03 12:58:01,551 - INFO - [*] PHANTOM IDS v3 — 60-feature pipeline + DoS detection
+2026-04-03 12:58:01,551 - INFO - [*] Interface : eth1
+2026-04-03 12:58:01,551 - INFO - [*] Workers   : 4
+2026-04-03 12:58:01,551 - INFO - [*] Detectors : ENTROPY_DROP, BURST_FLOOD, SYN_IMBALANCE
+2026-04-03 12:58:01,551 - INFO - [*] Whitelist : {'192.168.10.50', '192.168.10.20', '192.168.10.1'}
+2026-04-03 12:58:01,551 - INFO - [*] Features  : 50 ML columns
+2026-04-03 12:58:01,555 - INFO - [*] Worker 0 started — PID 72144
+2026-04-03 12:58:01,556 - INFO - [Worker 0] Started — PID 72144 — mode: LIVE
+2026-04-03 12:58:01,558 - INFO - [*] Worker 1 started — PID 72145
+2026-04-03 12:58:01,560 - INFO - [Worker 1] Started — PID 72145 — mode: LIVE
+2026-04-03 12:58:01,561 - INFO - [*] Worker 2 started — PID 72146
+2026-04-03 12:58:01,562 - INFO - [Worker 2] Started — PID 72146 — mode: LIVE
+2026-04-03 12:58:01,563 - INFO - [*] Worker 3 started — PID 72147
+2026-04-03 12:58:01,564 - INFO - [Capture] Sniffing on eth1 — ALL protocols + DoS detection
+2026-04-03 12:58:01,565 - INFO - [Worker 3] Started — PID 72147 — mode: LIVE
+2026-04-03 13:00:28,104 - INFO - [Worker 0] Saved 1 flows (total: 1)
+2026-04-03 13:00:36,568 - INFO - [Worker 0] Saved 1 flows (total: 2)
+2026-04-03 13:02:06,429 - INFO - [Worker 0] Saved 2 flows (total: 4)
+2026-04-03 13:02:06,437 - INFO - [Worker 2] Saved 1 flows (total: 1)
+2026-04-03 13:02:14,589 - INFO - [Worker 0] Saved 478 flows (total: 482)
+2026-04-03 13:02:14,599 - INFO - [Worker 2] Saved 434 flows (total: 435)
+2026-04-03 13:02:14,666 - INFO - [Worker 3] Saved 511 flows (total: 511)
+2026-04-03 13:02:14,668 - INFO - [Worker 1] Saved 471 flows (total: 471)
+2026-04-03 13:02:22,766 - INFO - [Worker 2] Saved 468 flows (total: 903)
+2026-04-03 13:02:22,769 - INFO - [Worker 0] Saved 479 flows (total: 961)
+2026-04-03 13:02:22,804 - INFO - [Worker 1] Saved 472 flows (total: 943)
+2026-04-03 13:02:22,820 - INFO - [Worker 3] Saved 486 flows (total: 997)
+2026-04-03 13:02:30,939 - INFO - [Worker 0] Saved 487 flows (total: 1448)
+2026-04-03 13:02:30,944 - INFO - [Worker 1] Saved 463 flows (total: 1406)
+2026-04-03 13:02:30,982 - INFO - [Worker 2] Saved 464 flows (total: 1367)
+2026-04-03 13:02:30,989 - INFO - [Worker 3] Saved 437 flows (total: 1434)
+2026-04-03 13:02:39,024 - INFO - [Worker 0] Saved 302 flows (total: 1750)
+2026-04-03 13:02:39,038 - INFO - [Worker 1] Saved 355 flows (total: 1761)
+2026-04-03 13:02:39,083 - INFO - [Worker 3] Saved 321 flows (total: 1755)
+2026-04-03 13:02:39,091 - INFO - [Worker 2] Saved 327 flows (total: 1694)
+2026-04-03 13:02:47,346 - INFO - [Worker 3] Saved 96 flows (total: 1851)
+2026-04-03 13:02:47,348 - INFO - [Worker 2] Saved 110 flows (total: 1804)
+2026-04-03 13:02:47,355 - INFO - [Worker 1] Saved 126 flows (total: 1887)
+2026-04-03 13:02:47,355 - INFO - [Worker 0] Saved 119 flows (total: 1869)
+2026-04-03 13:03:27,930 - INFO - [Worker 3] Saved 1 flows (total: 1852)
+2026-04-03 13:03:27,930 - INFO - [Worker 2] Saved 1 flows (total: 1805)
+2026-04-03 13:03:28,933 - INFO - [Worker 1] Saved 1 flows (total: 1888)
+2026-04-03 13:03:28,934 - INFO - [Worker 0] Saved 1 flows (total: 1870)
+2026-04-03 13:05:06,742 - INFO - [Worker 2] Saved 1 flows (total: 1806)
+2026-04-03 13:05:06,742 - INFO - [Worker 3] Saved 1 flows (total: 1853)
+2026-04-03 13:05:07,741 - INFO - [Worker 0] Saved 1 flows (total: 1871)
+2026-04-03 13:05:07,742 - INFO - [Worker 1] Saved 1 flows (total: 1889)
+2026-04-03 13:07:20,486 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,486 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,486 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,486 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,486 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,627 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,627 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,627 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,627 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,627 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,754 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,754 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,754 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,754 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:20,754 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 13:07:23,755 - INFO - [*] IDS stopped cleanly.
+2026-04-03 13:07:23,755 - INFO - [*] IDS stopped cleanly.
+2026-04-03 13:07:23,755 - INFO - [*] IDS stopped cleanly.
+2026-04-03 13:07:23,755 - INFO - [*] IDS stopped cleanly.
+2026-04-03 13:07:23,755 - INFO - [*] IDS stopped cleanly.

@@ -1,0 +1,51 @@
+services:
+  worker:
+    build:
+      context: .
+      dockerfile: SignatureIDS.Worker/Dockerfile
+    image: signatureids-worker:latest
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs
+    # NOTE: No depends_on mongodb — the Worker connects to MongoDB Atlas
+    # via MONGODB_CONNECTION_STRING in .env. The local mongodb service
+    # below is only needed if you switch to a local MongoDB instance.
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "5"
+
+  # ── Optional: local MongoDB ──────────────────────────────────
+  # Only needed if you switch MONGODB_CONNECTION_STRING to
+  # mongodb://localhost:27017 in .env. Otherwise Atlas is used
+  # and this service can stay stopped.
+  #
+  # To start:  docker compose up mongodb
+  # To stop:   docker compose stop mongodb
+  mongodb:
+    image: mongo:6
+    restart: unless-stopped
+    profiles: ["local-db"]
+    environment:
+      MONGO_INITDB_DATABASE: IDSN
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  mongo_data:
+
+

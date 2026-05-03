@@ -1,0 +1,347 @@
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.7.2 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.7.2 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator PowerTransformer from version 1.7.2 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2026-04-06 14:26:07,111 [ML-API] INFO Model loaded: LGBMClassifier
+2026-04-06 14:26:07,111 [ML-API] INFO Model classes: ['ARP', 'BRUTE', 'DOS', 'NORMAL', 'RECON']
+2026-04-06 14:26:07,112 [ML-API] INFO [WATCHER] Started — polling /home/kali/IDS_Project/output every 2s
+2026-04-06 14:26:07,112 [ML-API] INFO [*] CSV watcher thread started
+============================================================
+  PHANTOM ML Inference API + CSV Watcher (v4)
+  Flask API  → http://0.0.0.0:5001/predict
+  Watching   → /home/kali/IDS_Project/output
+  Dashboard  → http://127.0.0.1:5000/alert
+  Features   : 50
+  State Machine:
+    Confirm attack  : 2 consecutive windows
+    Confirm normal  : 3 consecutive windows
+    Confidence floor: 40%
+    Min flows/attack: 2
+============================================================
+ * Serving Flask app 'realtime_predictor'
+ * Debug mode: off
+2026-04-06 14:26:07,119 [ML-API] INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://172.16.10.128:5001
+2026-04-06 14:26:07,119 [ML-API] INFO [33mPress CTRL+C to quit[0m
+2026-04-06 14:26:07,732 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:26:07] "GET /health HTTP/1.1" 200 -
+2026-04-06 14:26:39,470 [ML-API] INFO [WATCHER] flows_20260406_142638_w1_17900.csv: BRUTE | conf=99% | flows=2 | votes={'BRUTE': 2}
+2026-04-06 14:26:39,470 [ML-API] INFO [STATE] Pending attack: BRUTE (1/2)
+2026-04-06 14:26:39,804 [ML-API] INFO [WATCHER] flows_20260406_142638_w2_17901.csv: BRUTE | conf=99% | flows=2 | votes={'BRUTE': 2}
+2026-04-06 14:26:39,805 [ML-API] WARNING [STATE] MONITORING → ACTIVE: BRUTE | conf=99% | 2 consecutive windows
+2026-04-06 14:26:42,649 [ML-API] INFO [WATCHER] flows_20260406_142638_w3_17902.csv: BRUTE | conf=99% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:26:43,157 [ML-API] INFO [CONFIDENCE] RECON below floor (39% < 40%) → NORMAL
+2026-04-06 14:26:43,157 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:26:43,158 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:26:43] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:26:47,288 [ML-API] INFO [WATCHER] flows_20260406_142646_w1_17900.csv: BRUTE | conf=90% | flows=2 | votes={'BRUTE': 2}
+2026-04-06 14:26:47,968 [ML-API] INFO [WATCHER] flows_20260406_142646_w3_17902.csv: BRUTE | conf=90% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:26:48,253 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:26:48,253 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:26:48,254 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:26:48] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:26:50,643 [ML-API] INFO [WATCHER] flows_20260406_142646_w2_17901.csv: BRUTE | conf=90% | flows=2 | votes={'BRUTE': 2}
+2026-04-06 14:26:53,310 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:26:53,311 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:26:53,311 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:26:53] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:26:55,316 [ML-API] INFO [WATCHER] flows_20260406_142654_w3_17902.csv: BRUTE | conf=86% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:26:58,016 [ML-API] INFO [WATCHER] flows_20260406_142655_w1_17900.csv: BRUTE | conf=54% | flows=4 | votes={'DOS': 2, 'BRUTE': 2}
+2026-04-06 14:26:58,398 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:26:58,399 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:26:58,399 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:26:58] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:26:58,850 [ML-API] INFO [WATCHER] flows_20260406_142655_w2_17901.csv: BRUTE | conf=54% | flows=4 | votes={'DOS': 2, 'BRUTE': 2}
+2026-04-06 14:27:03,451 [ML-API] INFO [CONFIDENCE] RECON below floor (34% < 40%) → NORMAL
+2026-04-06 14:27:03,451 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:27:03,451 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:27:03] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:27:03,634 [ML-API] INFO [CONFIDENCE] DOS below floor (27% < 40%) → NORMAL
+2026-04-06 14:27:03,635 [ML-API] INFO [WATCHER] flows_20260406_142702_w3_17902.csv: NORMAL | conf=0% | flows=1 | votes={'DOS': 1}
+2026-04-06 14:27:03,635 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:27:05,982 [ML-API] INFO [WATCHER] flows_20260406_142704_w1_17900.csv: DOS | conf=57% | flows=4 | votes={'DOS': 4}
+2026-04-06 14:27:06,631 [ML-API] INFO [WATCHER] flows_20260406_142704_w2_17901.csv: DOS | conf=57% | flows=4 | votes={'DOS': 4}
+2026-04-06 14:27:08,508 [ML-API] INFO [CONFIDENCE] RECON below floor (29% < 40%) → NORMAL
+2026-04-06 14:27:08,508 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:27:08,509 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:27:08] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:27:11,377 [ML-API] INFO [WATCHER] flows_20260406_142710_w3_17902.csv: DOS | conf=57% | flows=2 | votes={'DOS': 2}
+2026-04-06 14:27:27,772 [ML-API] INFO [WATCHER] No CSV for 15s while ACTIVE → forcing MONITORING
+2026-04-06 14:27:27,776 [ML-API] INFO [STATE] → MONITORING (sent CLEAR to dashboard)
+2026-04-06 14:27:36,112 [ML-API] INFO [WATCHER] flows_20260406_142735_w3_17902.csv: BRUTE | conf=99% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:27:36,112 [ML-API] INFO [STATE] Pending attack: BRUTE (1/2)
+2026-04-06 14:27:38,446 [ML-API] INFO [WATCHER] flows_20260406_142737_w2_17901.csv: BRUTE | conf=99% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:27:38,446 [ML-API] WARNING [STATE] MONITORING → ACTIVE: BRUTE | conf=99% | 2 consecutive windows
+2026-04-06 14:27:43,575 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:27:43,575 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:27:43,575 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:27:43] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:27:43,652 [ML-API] INFO [WATCHER] flows_20260406_142741_w0_17899.csv: BRUTE | conf=45% | flows=5 | votes={'BRUTE': 2, 'DOS': 3}
+2026-04-06 14:27:46,312 [ML-API] INFO [WATCHER] flows_20260406_142743_w3_17902.csv: DOS | conf=47% | flows=5 | votes={'DOS': 4, 'BRUTE': 1}
+2026-04-06 14:27:46,999 [ML-API] INFO [WATCHER] flows_20260406_142744_w1_17900.csv: BRUTE | conf=99% | flows=3 | votes={'BRUTE': 3}
+2026-04-06 14:27:47,710 [ML-API] INFO [WATCHER] flows_20260406_142745_w2_17901.csv: BRUTE | conf=44% | flows=5 | votes={'BRUTE': 2, 'DOS': 3}
+2026-04-06 14:27:48,731 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:27:48,732 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:27:48,733 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:27:48] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:27:52,529 [ML-API] INFO [WATCHER] flows_20260406_142750_w0_17899.csv: BRUTE | conf=99% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:27:53,977 [ML-API] INFO [CONFIDENCE] RECON below floor (33% < 40%) → NORMAL
+2026-04-06 14:27:53,977 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:27:53,979 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:27:53] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:27:55,452 [ML-API] INFO [WATCHER] flows_20260406_142752_w1_17900.csv: BRUTE | conf=55% | flows=15 | votes={'BRUTE': 8, 'DOS': 7}
+2026-04-06 14:27:56,173 [ML-API] INFO [CONFIDENCE] DOS below floor (39% < 40%) → NORMAL
+2026-04-06 14:27:56,173 [ML-API] INFO [WATCHER] flows_20260406_142753_w2_17901.csv: NORMAL | conf=0% | flows=3 | votes={'BRUTE': 1, 'DOS': 2}
+2026-04-06 14:27:56,174 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:27:59,076 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:27:59,076 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:27:59,077 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:27:59] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:00,533 [ML-API] INFO [WATCHER] flows_20260406_142758_w0_17899.csv: BRUTE | conf=86% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:28:01,438 [ML-API] INFO [WATCHER] flows_20260406_142800_w3_17902.csv: BRUTE | conf=99% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:28:04,331 [ML-API] INFO [WATCHER] flows_20260406_142801_w1_17900.csv: BRUTE | conf=46% | flows=14 | votes={'BRUTE': 7, 'DOS': 7}
+2026-04-06 14:28:04,337 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:28:04,337 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:28:04,339 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:04] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:05,379 [ML-API] INFO [WATCHER] flows_20260406_142801_w2_17901.csv: BRUTE | conf=99% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:28:08,108 [ML-API] INFO [WATCHER] flows_20260406_142807_w0_17899.csv: BRUTE | conf=66% | flows=6 | votes={'BRUTE': 4, 'DOS': 2}
+2026-04-06 14:28:09,431 [ML-API] INFO [CONFIDENCE] RECON below floor (34% < 40%) → NORMAL
+2026-04-06 14:28:09,431 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:28:09,431 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:09] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:10,814 [ML-API] INFO [WATCHER] flows_20260406_142808_w3_17902.csv: BRUTE | conf=57% | flows=2 | votes={'RECON': 1, 'BRUTE': 1}
+2026-04-06 14:28:11,735 [ML-API] INFO [WATCHER] flows_20260406_142809_w2_17901.csv: BRUTE | conf=50% | flows=2 | votes={'BRUTE': 1, 'DOS': 1}
+2026-04-06 14:28:14,702 [ML-API] INFO [CONFIDENCE] BRUTE below floor (30% < 40%) → NORMAL
+2026-04-06 14:28:14,702 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:28:14,703 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:14] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:19,822 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:28:19,822 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:28:19,823 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:19] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:24,455 [ML-API] INFO [WATCHER] flows_20260406_142823_w0_17899.csv: ARP | conf=70% | flows=1 | votes={'ARP': 1}
+2026-04-06 14:28:29,878 [ML-API] INFO [.NET] ATTACK: ARP | conf=94% | flows=1
+2026-04-06 14:28:29,878 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:29] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:33,090 [ML-API] INFO [WATCHER] flows_20260406_142832_w0_17899.csv: ARP | conf=70% | flows=1 | votes={'ARP': 1}
+2026-04-06 14:28:35,220 [ML-API] INFO [.NET] ATTACK: ARP | conf=75% | flows=1
+2026-04-06 14:28:35,221 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:35] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:40,559 [ML-API] INFO [.NET] ATTACK: ARP | conf=75% | flows=1
+2026-04-06 14:28:40,560 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:40] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:43,871 [ML-API] INFO [PRE-FILTER] Override ARP → NORMAL (reason: Low-volume (1 flows, rate=1), no auth ports)
+2026-04-06 14:28:43,871 [ML-API] INFO [WATCHER] flows_20260406_142841_w0_17899.csv: NORMAL | conf=0% | flows=1 | votes={'ARP': 1}
+2026-04-06 14:28:43,871 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:28:50,960 [ML-API] INFO [CONFIDENCE] RECON below floor (32% < 40%) → NORMAL
+2026-04-06 14:28:50,960 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:28:50,961 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:50] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:28:52,206 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:28:52,206 [ML-API] INFO [WATCHER] flows_20260406_142850_w0_17899.csv: NORMAL | conf=0% | flows=1 | votes={'RECON': 1}
+2026-04-06 14:28:52,206 [ML-API] INFO [STATE] Cooldown: 2/3 normal windows
+2026-04-06 14:28:52,548 [ML-API] INFO [WATCHER] flows_20260406_142851_w1_17900.csv: RECON | conf=66% | flows=6 | votes={'RECON': 4, 'DOS': 1, 'NORMAL': 1}
+2026-04-06 14:28:53,195 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:28:53,195 [ML-API] INFO [WATCHER] flows_20260406_142851_w3_17902.csv: NORMAL | conf=0% | flows=1 | votes={'RECON': 1}
+2026-04-06 14:28:53,195 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:28:55,549 [ML-API] INFO [WATCHER] flows_20260406_142852_w2_17901.csv: RECON | conf=88% | flows=3 | votes={'RECON': 3}
+2026-04-06 14:28:56,020 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:28:56,020 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:28:56,021 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:28:56] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:29:00,203 [ML-API] INFO [WATCHER] flows_20260406_142858_w0_17899.csv: RECON | conf=40% | flows=10 | votes={'DOS': 6, 'NORMAL': 1, 'RECON': 3}
+2026-04-06 14:29:00,874 [ML-API] INFO [WATCHER] flows_20260406_142859_w1_17900.csv: RECON | conf=73% | flows=9 | votes={'DOS': 2, 'RECON': 7}
+2026-04-06 14:29:01,081 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:29:01,081 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:29:01,081 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:29:01] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:29:01,520 [ML-API] INFO [WATCHER] flows_20260406_142859_w3_17902.csv: RECON | conf=65% | flows=5 | votes={'DOS': 2, 'RECON': 3}
+2026-04-06 14:29:04,195 [ML-API] INFO [WATCHER] flows_20260406_142900_w2_17901.csv: RECON | conf=46% | flows=11 | votes={'DOS': 5, 'NORMAL': 1, 'RECON': 5}
+2026-04-06 14:29:16,240 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:29:16,240 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:29:16,241 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:29:16] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:29:20,501 [ML-API] INFO [WATCHER] No CSV for 15s while ACTIVE → forcing MONITORING
+2026-04-06 14:29:20,506 [ML-API] INFO [STATE] → MONITORING (sent CLEAR to dashboard)
+2026-04-06 14:29:31,321 [ML-API] INFO [CONFIDENCE] RECON below floor (34% < 40%) → NORMAL
+2026-04-06 14:29:31,321 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:29:31,321 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:29:31] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:29:34,844 [ML-API] INFO [WATCHER] flows_20260406_142933_w2_17901.csv: RECON | conf=67% | flows=2 | votes={'RECON': 2}
+2026-04-06 14:29:34,844 [ML-API] INFO [STATE] Pending attack: RECON (1/2)
+2026-04-06 14:29:36,373 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:29:36,373 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:29:36,374 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:29:36] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:32:29,518 [ML-API] INFO [WATCHER] flows_20260406_143228_w3_17902.csv: RECON | conf=72% | flows=2 | votes={'RECON': 2}
+2026-04-06 14:32:29,519 [ML-API] WARNING [STATE] MONITORING → ACTIVE: RECON | conf=72% | 2 consecutive windows
+2026-04-06 14:32:31,566 [ML-API] INFO [CONFIDENCE] RECON below floor (34% < 40%) → NORMAL
+2026-04-06 14:32:31,566 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:32:31,567 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:32:31] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:32:36,361 [ML-API] INFO [PRE-FILTER] Override RECON → NORMAL (reason: ARP with low flux (0.0), low eps1 (0.50))
+2026-04-06 14:32:36,362 [ML-API] INFO [WATCHER] flows_20260406_143234_w0_17899.csv: NORMAL | conf=0% | flows=2 | votes={'RECON': 2}
+2026-04-06 14:32:36,362 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:32:36,764 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:32:36,765 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:32:36,766 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:32:36] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:32:47,075 [ML-API] INFO [WATCHER] flows_20260406_143244_w1_17900.csv: RECON | conf=68% | flows=2 | votes={'BRUTE': 1, 'RECON': 1}
+2026-04-06 14:32:47,115 [ML-API] INFO [CONFIDENCE] RECON below floor (32% < 40%) → NORMAL
+2026-04-06 14:32:47,115 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:32:47,116 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:32:47] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:32:47,969 [ML-API] INFO [WATCHER] flows_20260406_143245_w2_17901.csv: RECON | conf=78% | flows=5 | votes={'RECON': 4, 'DOS': 1}
+2026-04-06 14:32:50,758 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:32:50,759 [ML-API] INFO [WATCHER] flows_20260406_143246_w3_17902.csv: NORMAL | conf=0% | flows=1 | votes={'RECON': 1}
+2026-04-06 14:32:50,759 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:32:52,329 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:32:52,329 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:32:52,330 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:32:52] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:32:53,284 [ML-API] INFO [WATCHER] flows_20260406_143250_w0_17899.csv: RECON | conf=84% | flows=2 | votes={'RECON': 2}
+2026-04-06 14:32:56,137 [ML-API] INFO [WATCHER] flows_20260406_143253_w1_17900.csv: RECON | conf=52% | flows=14 | votes={'RECON': 10, 'DOS': 3, 'NORMAL': 1}
+2026-04-06 14:32:56,986 [ML-API] INFO [WATCHER] flows_20260406_143254_w2_17901.csv: RECON | conf=54% | flows=11 | votes={'DOS': 3, 'RECON': 6, 'NORMAL': 1, 'BRUTE': 1}
+2026-04-06 14:32:57,492 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:32:57,492 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:32:57,493 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:32:57] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:32:57,774 [ML-API] INFO [WATCHER] flows_20260406_143255_w3_17902.csv: RECON | conf=62% | flows=12 | votes={'RECON': 9, 'DOS': 3}
+2026-04-06 14:33:00,853 [ML-API] INFO [WATCHER] flows_20260406_143259_w0_17899.csv: RECON | conf=52% | flows=6 | votes={'DOS': 2, 'RECON': 4}
+2026-04-06 14:33:02,654 [ML-API] INFO [CONFIDENCE] DOS below floor (39% < 40%) → NORMAL
+2026-04-06 14:33:02,655 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:33:02,656 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:33:02] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:33:07,859 [ML-API] INFO [CONFIDENCE] RECON below floor (36% < 40%) → NORMAL
+2026-04-06 14:33:07,861 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:33:07,863 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:33:07] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:33:13,125 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:33:13,127 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:33:13,128 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:33:13] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:33:17,224 [ML-API] INFO [WATCHER] No CSV for 15s while ACTIVE → forcing MONITORING
+2026-04-06 14:33:17,238 [ML-API] INFO [STATE] → MONITORING (sent CLEAR to dashboard)
+2026-04-06 14:33:18,305 [ML-API] INFO [CONFIDENCE] RECON below floor (33% < 40%) → NORMAL
+2026-04-06 14:33:18,306 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:33:18,307 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:33:18] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:07,756 [ML-API] INFO [WATCHER] flows_20260406_143405_w1_17900.csv: BRUTE | conf=95% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:34:07,756 [ML-API] INFO [STATE] Pending attack: BRUTE (1/2)
+2026-04-06 14:34:08,461 [ML-API] INFO [CONFIDENCE] DOS below floor (32% < 40%) → NORMAL
+2026-04-06 14:34:08,462 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:08,463 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:08] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:10,280 [ML-API] INFO [WATCHER] flows_20260406_143407_w2_17901.csv: BRUTE | conf=74% | flows=3 | votes={'DOS': 1, 'BRUTE': 2}
+2026-04-06 14:34:10,280 [ML-API] WARNING [STATE] MONITORING → ACTIVE: BRUTE | conf=74% | 2 consecutive windows
+2026-04-06 14:34:11,056 [ML-API] INFO [WATCHER] flows_20260406_143407_w3_17902.csv: BRUTE | conf=59% | flows=7 | votes={'BRUTE': 4, 'DOS': 3}
+2026-04-06 14:34:13,631 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:34:13,631 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:13,632 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:13] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:13,846 [ML-API] INFO [WATCHER] flows_20260406_143411_w0_17899.csv: BRUTE | conf=99% | flows=1 | votes={'BRUTE': 1}
+2026-04-06 14:34:16,678 [ML-API] INFO [WATCHER] flows_20260406_143414_w1_17900.csv: BRUTE | conf=95% | flows=4 | votes={'BRUTE': 4}
+2026-04-06 14:34:17,524 [ML-API] INFO [WATCHER] flows_20260406_143415_w2_17901.csv: DOS | conf=43% | flows=4 | votes={'BRUTE': 1, 'DOS': 3}
+2026-04-06 14:34:18,430 [ML-API] INFO [WATCHER] flows_20260406_143415_w3_17902.csv: BRUTE | conf=53% | flows=6 | votes={'BRUTE': 3, 'DOS': 3}
+2026-04-06 14:34:19,025 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:34:19,027 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:19,029 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:19] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:21,376 [ML-API] INFO [WATCHER] flows_20260406_143420_w0_17899.csv: BRUTE | conf=51% | flows=4 | votes={'BRUTE': 2, 'DOS': 2}
+2026-04-06 14:34:24,384 [ML-API] INFO [WATCHER] flows_20260406_143423_w1_17900.csv: BRUTE | conf=72% | flows=4 | votes={'BRUTE': 3, 'DOS': 1}
+2026-04-06 14:34:24,392 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:34:24,393 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:24,395 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:24] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:27,177 [ML-API] INFO [CONFIDENCE] BRUTE below floor (37% < 40%) → NORMAL
+2026-04-06 14:34:27,178 [ML-API] INFO [WATCHER] flows_20260406_143423_w3_17902.csv: NORMAL | conf=0% | flows=7 | votes={'BRUTE': 3, 'DOS': 4}
+2026-04-06 14:34:27,178 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:34:27,654 [ML-API] INFO [CONFIDENCE] DOS below floor (39% < 40%) → NORMAL
+2026-04-06 14:34:27,655 [ML-API] INFO [WATCHER] flows_20260406_143424_w2_17901.csv: NORMAL | conf=0% | flows=3 | votes={'BRUTE': 1, 'DOS': 2}
+2026-04-06 14:34:27,655 [ML-API] INFO [STATE] Cooldown: 2/3 normal windows
+2026-04-06 14:34:30,290 [ML-API] INFO [WATCHER] flows_20260406_143428_w0_17899.csv: DOS | conf=45% | flows=4 | votes={'DOS': 3, 'BRUTE': 1}
+2026-04-06 14:34:33,153 [ML-API] INFO [WATCHER] flows_20260406_143431_w1_17900.csv: BRUTE | conf=51% | flows=8 | votes={'DOS': 4, 'BRUTE': 4}
+2026-04-06 14:34:33,996 [ML-API] INFO [CONFIDENCE] DOS below floor (39% < 40%) → NORMAL
+2026-04-06 14:34:33,997 [ML-API] INFO [WATCHER] flows_20260406_143432_w3_17902.csv: NORMAL | conf=0% | flows=3 | votes={'BRUTE': 1, 'DOS': 2}
+2026-04-06 14:34:33,997 [ML-API] INFO [STATE] Cooldown: 1/3 normal windows
+2026-04-06 14:34:34,605 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:34:34,605 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:34,606 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:34] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:36,481 [ML-API] INFO [WATCHER] flows_20260406_143433_w2_17901.csv: BRUTE | conf=65% | flows=6 | votes={'BRUTE': 4, 'DOS': 2}
+2026-04-06 14:34:39,764 [ML-API] INFO [CONFIDENCE] RECON below floor (30% < 40%) → NORMAL
+2026-04-06 14:34:39,764 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:39,765 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:39] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:41,302 [ML-API] INFO [WATCHER] flows_20260406_143439_w1_17900.csv: DOS | conf=56% | flows=2 | votes={'DOS': 2}
+2026-04-06 14:34:45,012 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:34:45,012 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:45,013 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:45] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:46,129 [ML-API] INFO [WATCHER] flows_20260406_143444_w0_17899.csv: ARP | conf=70% | flows=1 | votes={'ARP': 1}
+2026-04-06 14:34:50,202 [ML-API] INFO [CONFIDENCE] DOS below floor (31% < 40%) → NORMAL
+2026-04-06 14:34:50,203 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:34:50,204 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:50] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:34:54,973 [ML-API] INFO [WATCHER] flows_20260406_143452_w0_17899.csv: ARP | conf=70% | flows=1 | votes={'ARP': 1}
+2026-04-06 14:34:55,468 [ML-API] INFO [.NET] ATTACK: ARP | conf=94% | flows=1
+2026-04-06 14:34:55,470 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:34:55] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:35:01,001 [ML-API] INFO [.NET] ATTACK: ARP | conf=95% | flows=1
+2026-04-06 14:35:01,002 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:35:01] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:35:04,028 [ML-API] INFO [WATCHER] flows_20260406_143502_w0_17899.csv: ARP | conf=70% | flows=1 | votes={'ARP': 1}
+2026-04-06 14:35:06,636 [ML-API] INFO [.NET] ATTACK: ARP | conf=75% | flows=1
+2026-04-06 14:35:06,638 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:35:06] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:35:12,146 [ML-API] INFO [.NET] ATTACK: ARP | conf=95% | flows=1
+2026-04-06 14:35:12,147 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:35:12] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:35:13,100 [ML-API] INFO [WATCHER] flows_20260406_143510_w0_17899.csv: ARP | conf=70% | flows=1 | votes={'ARP': 1}
+2026-04-06 14:35:29,467 [ML-API] INFO [WATCHER] No CSV for 15s while ACTIVE → forcing MONITORING
+2026-04-06 14:35:29,481 [ML-API] INFO [STATE] → MONITORING (sent CLEAR to dashboard)
+2026-04-06 14:35:42,603 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:35:42,604 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:35:42,604 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:35:42] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:12,387 [ML-API] INFO [WATCHER] flows_20260406_143610_w3_17902.csv: DOS | conf=92% | flows=73 | votes={'DOS': 73}
+2026-04-06 14:36:12,388 [ML-API] INFO [STATE] Pending attack: DOS (1/2)
+2026-04-06 14:36:13,091 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:13,092 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:13,093 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:13] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:15,065 [ML-API] INFO [WATCHER] flows_20260406_143611_w1_17900.csv: DOS | conf=95% | flows=86 | votes={'DOS': 86}
+2026-04-06 14:36:15,066 [ML-API] WARNING [STATE] MONITORING → ACTIVE: DOS (FRAG_FLOOD) | conf=95% | 2 consecutive windows
+2026-04-06 14:36:16,116 [ML-API] INFO [WATCHER] flows_20260406_143611_w2_17901.csv: DOS | conf=94% | flows=105 | votes={'DOS': 105}
+2026-04-06 14:36:18,322 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:18,324 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:18,325 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:18] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:19,175 [ML-API] INFO [WATCHER] flows_20260406_143615_w0_17899.csv: DOS | conf=94% | flows=237 | votes={'DOS': 235, 'RECON': 2}
+2026-04-06 14:36:22,099 [ML-API] INFO [WATCHER] flows_20260406_143619_w3_17902.csv: DOS | conf=98% | flows=201 | votes={'DOS': 201}
+2026-04-06 14:36:23,123 [ML-API] INFO [WATCHER] flows_20260406_143620_w1_17900.csv: DOS | conf=98% | flows=182 | votes={'DOS': 182}
+2026-04-06 14:36:23,506 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:23,507 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:23,508 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:23] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:24,083 [ML-API] INFO [WATCHER] flows_20260406_143620_w2_17901.csv: DOS | conf=98% | flows=152 | votes={'DOS': 152}
+2026-04-06 14:36:27,073 [ML-API] INFO [WATCHER] flows_20260406_143624_w0_17899.csv: DOS | conf=94% | flows=9 | votes={'DOS': 9}
+2026-04-06 14:36:28,768 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:28,769 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:28,770 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:28] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:34,049 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:34,050 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:34,053 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:34] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:39,306 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:39,307 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:39,308 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:39] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:41,431 [ML-API] INFO [WATCHER] No CSV for 15s while ACTIVE → forcing MONITORING
+2026-04-06 14:36:41,447 [ML-API] INFO [STATE] → MONITORING (sent CLEAR to dashboard)
+2026-04-06 14:36:44,399 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:44,399 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:44,400 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:44] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:49,658 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:49,659 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:49,660 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:49] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:36:54,840 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:36:54,841 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:36:54,842 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:36:54] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:00,068 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:37:00,069 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:00,069 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:00] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:05,362 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:37:05,362 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:05,365 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:05] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:10,527 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:37:10,528 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:10,530 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:10] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:15,596 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:37:15,596 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:15,597 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:15] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:20,678 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:37:20,678 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:20,679 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:20] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:25,932 [ML-API] INFO [CONFIDENCE] DOS below floor (30% < 40%) → NORMAL
+2026-04-06 14:37:25,933 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:25,934 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:25] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:31,030 [ML-API] INFO [CONFIDENCE] DOS below floor (29% < 40%) → NORMAL
+2026-04-06 14:37:31,031 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:31,031 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:31] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:36,101 [ML-API] INFO [CONFIDENCE] RECON below floor (29% < 40%) → NORMAL
+2026-04-06 14:37:36,102 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:36,102 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:36] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:41,184 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:37:41,185 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:41,185 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:41] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:37:46,239 [ML-API] INFO [MIN-FLOWS] Only 1 attack flow(s) (need 2) → NORMAL
+2026-04-06 14:37:46,239 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:37:46,240 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:37:46] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:40:51,567 [ML-API] INFO [CONFIDENCE] BRUTE below floor (31% < 40%) → NORMAL
+2026-04-06 14:40:51,568 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:40:51,571 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:40:51] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:40:54,269 [ML-API] INFO [CONFIDENCE] RECON below floor (36% < 40%) → NORMAL
+2026-04-06 14:40:54,271 [ML-API] INFO [WATCHER] flows_20260406_144052_w1_17900.csv: NORMAL | conf=0% | flows=2 | votes={'RECON': 1, 'BRUTE': 1}
+2026-04-06 14:41:01,737 [ML-API] INFO [CONFIDENCE] DOS below floor (36% < 40%) → NORMAL
+2026-04-06 14:41:01,739 [ML-API] INFO [.NET] NORMAL: NORMAL | conf=0% | flows=1
+2026-04-06 14:41:01,740 [ML-API] INFO 127.0.0.1 - - [06/Apr/2026 14:41:01] "POST /predict HTTP/1.1" 200 -
+2026-04-06 14:41:02,790 [ML-API] INFO [WATCHER] flows_20260406_144100_w2_17901.csv: DOS | conf=49% | flows=5 | votes={'RECON': 2, 'DOS': 3}
+2026-04-06 14:41:02,790 [ML-API] INFO [STATE] Pending attack: DOS (1/2)

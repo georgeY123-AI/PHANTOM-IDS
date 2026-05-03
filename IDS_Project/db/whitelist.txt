@@ -1,0 +1,29 @@
+# ═══════════════════════════════════════════════════════════════════
+# IPS Whitelist — IPs that must NEVER be blocked
+# ═══════════════════════════════════════════════════════════════════
+# Location: /home/kali/IDS_Project/db/whitelist.txt
+# Format:   One IP per line. Lines starting with # are comments.
+#
+# IMPORTANT: The IPS blocker ALWAYS protects these IPs regardless
+# of this file:
+#   192.168.10.1   (gateway)
+#   192.168.10.50  (IDS machine)
+#   127.0.0.1      (loopback)
+#
+# Add any additional trusted IPs below.
+# ═══════════════════════════════════════════════════════════════════
+
+# Gateway (also hardcoded — listed here for documentation)
+192.168.10.1
+
+# IDS machine itself (also hardcoded)
+192.168.10.50
+
+# Victim machine — comment this out during IPS testing
+# to allow blocking of attacker traffic through the victim
+# 192.168.10.20
+
+# DNS servers (if external)
+# 8.8.8.8
+# 8.8.4.4
+192.168.10.20

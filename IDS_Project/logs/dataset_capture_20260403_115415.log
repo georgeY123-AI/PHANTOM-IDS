@@ -1,0 +1,49 @@
+2026-04-03 11:54:15,700 - INFO - [*] DATASET mode: BRUTE
+2026-04-03 11:54:15,700 - INFO - [*] Interface : eth1
+2026-04-03 11:54:15,700 - INFO - [*] Workers   : 4
+2026-04-03 11:54:15,700 - INFO - [*] Output    : /home/kali/IDS_Project/output
+2026-04-03 11:54:15,700 - INFO - [*] Features  : 50 ML + 4 metadata = 54 columns
+2026-04-03 11:54:15,705 - INFO - [*] Worker 0 started — PID 34123
+2026-04-03 11:54:15,707 - INFO - [Worker 0] Started — PID 34123 — mode: BRUTE
+2026-04-03 11:54:15,708 - INFO - [*] Worker 1 started — PID 34124
+2026-04-03 11:54:15,711 - INFO - [*] Worker 2 started — PID 34125
+2026-04-03 11:54:15,713 - INFO - [Worker 1] Started — PID 34124 — mode: BRUTE
+2026-04-03 11:54:15,713 - INFO - [Worker 2] Started — PID 34125 — mode: BRUTE
+2026-04-03 11:54:15,723 - INFO - [Worker 3] Started — PID 34126 — mode: BRUTE
+2026-04-03 11:54:15,722 - INFO - [*] Worker 3 started — PID 34126
+2026-04-03 11:54:15,724 - INFO - [Capture] Sniffing on eth1 — ALL protocols — sharding across 4 workers
+2026-04-03 11:54:36,061 - INFO - [Worker 0] Saved 2 flows (total: 2) → /home/kali/IDS_Project/output/flows_brute_20260403_115436_w0_34123.csv
+2026-04-03 11:54:36,067 - INFO - [Worker 2] Saved 3 flows (total: 3) → /home/kali/IDS_Project/output/flows_brute_20260403_115436_w2_34125.csv
+2026-04-03 11:54:36,071 - INFO - [Worker 3] Saved 2 flows (total: 2) → /home/kali/IDS_Project/output/flows_brute_20260403_115436_w3_34126.csv
+2026-04-03 11:54:56,092 - INFO - [Worker 0] Saved 3 flows (total: 5) → /home/kali/IDS_Project/output/flows_brute_20260403_115456_w0_34123.csv
+2026-04-03 11:54:57,027 - INFO - [Worker 2] Saved 1 flows (total: 4) → /home/kali/IDS_Project/output/flows_brute_20260403_115457_w2_34125.csv
+2026-04-03 11:54:57,039 - INFO - [Worker 3] Saved 1 flows (total: 3) → /home/kali/IDS_Project/output/flows_brute_20260403_115457_w3_34126.csv
+2026-04-03 11:54:57,077 - INFO - [Worker 1] Saved 2 flows (total: 2) → /home/kali/IDS_Project/output/flows_brute_20260403_115457_w1_34124.csv
+2026-04-03 11:55:16,685 - INFO - [Worker 0] Saved 4 flows (total: 9) → /home/kali/IDS_Project/output/flows_brute_20260403_115516_w0_34123.csv
+2026-04-03 11:55:17,558 - INFO - [Worker 2] Saved 3 flows (total: 7) → /home/kali/IDS_Project/output/flows_brute_20260403_115517_w2_34125.csv
+2026-04-03 11:55:17,637 - INFO - [Worker 3] Saved 4 flows (total: 7) → /home/kali/IDS_Project/output/flows_brute_20260403_115517_w3_34126.csv
+2026-04-03 11:55:17,684 - INFO - [Worker 1] Saved 3 flows (total: 5) → /home/kali/IDS_Project/output/flows_brute_20260403_115517_w1_34124.csv
+2026-04-03 11:55:57,548 - INFO - [Worker 0] Saved 2 flows (total: 11) → /home/kali/IDS_Project/output/flows_brute_20260403_115557_w0_34123.csv
+2026-04-03 11:55:57,677 - INFO - [Worker 2] Saved 2 flows (total: 9) → /home/kali/IDS_Project/output/flows_brute_20260403_115557_w2_34125.csv
+2026-04-03 11:55:57,701 - INFO - [Worker 1] Saved 1 flows (total: 6) → /home/kali/IDS_Project/output/flows_brute_20260403_115557_w1_34124.csv
+2026-04-03 11:56:17,869 - INFO - [Worker 2] Saved 1 flows (total: 10) → /home/kali/IDS_Project/output/flows_brute_20260403_115617_w2_34125.csv
+2026-04-03 11:56:17,996 - INFO - [Worker 3] Saved 1 flows (total: 8) → /home/kali/IDS_Project/output/flows_brute_20260403_115617_w3_34126.csv
+2026-04-03 11:56:18,002 - INFO - [Worker 0] Saved 1 flows (total: 12) → /home/kali/IDS_Project/output/flows_brute_20260403_115617_w0_34123.csv
+2026-04-03 11:56:18,003 - INFO - [Worker 1] Saved 2 flows (total: 8) → /home/kali/IDS_Project/output/flows_brute_20260403_115617_w1_34124.csv
+2026-04-03 11:56:27,546 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,547 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,547 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,547 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,547 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,702 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,703 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,703 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,703 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:27,703 - INFO - [*] Shutdown signal received — stopping all workers...
+2026-04-03 11:56:30,703 - INFO - [*] Dataset capture stopped cleanly.
+2026-04-03 11:56:30,703 - INFO - [*] Dataset capture stopped cleanly.
+2026-04-03 11:56:30,703 - INFO - [*] Dataset capture stopped cleanly.
+2026-04-03 11:56:30,703 - INFO - [*] Dataset capture stopped cleanly.
+2026-04-03 11:56:30,703 - INFO - [*] Dataset capture stopped cleanly.
+2026-04-03 11:56:30,714 - INFO - [Worker 2] Final flush: 4 flows (grand total: 14) → /home/kali/IDS_Project/output/flows_brute_20260403_115630_w2_34125_final.csv
+2026-04-03 11:56:30,716 - INFO - [Worker 0] Final flush: 1 flows (grand total: 13) → /home/kali/IDS_Project/output/flows_brute_20260403_115630_w0_34123_final.csv

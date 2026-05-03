@@ -1,0 +1,12 @@
+[Unit]
+Description=IDS OS Traffic Filter
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /home/kali/IDS_Project/scripts/block_os_traffic-ids.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+

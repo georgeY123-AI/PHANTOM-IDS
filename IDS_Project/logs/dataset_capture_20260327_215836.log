@@ -1,0 +1,70 @@
+2026-03-27 21:58:36,850 - INFO - [*] DATASET mode: DOS
+2026-03-27 21:58:36,850 - INFO - [*] Interface : eth1
+2026-03-27 21:58:36,850 - INFO - [*] Workers   : 4
+2026-03-27 21:58:36,850 - INFO - [*] Output    : /home/kali/IDS_Project/output
+2026-03-27 21:58:36,850 - INFO - [*] Features  : 50 ML + 4 metadata = 54 columns
+2026-03-27 21:58:36,858 - INFO - [Worker 0] Started — PID 358679 — mode: DOS
+2026-03-27 21:58:36,858 - INFO - [*] Worker 0 started — PID 358679
+2026-03-27 21:58:36,865 - INFO - [*] Worker 1 started — PID 358680
+2026-03-27 21:58:36,869 - INFO - [Worker 1] Started — PID 358680 — mode: DOS
+2026-03-27 21:58:36,876 - INFO - [*] Worker 2 started — PID 358681
+2026-03-27 21:58:36,882 - INFO - [Worker 3] Started — PID 358682 — mode: DOS
+2026-03-27 21:58:36,883 - INFO - [Worker 2] Started — PID 358681 — mode: DOS
+2026-03-27 21:58:36,883 - INFO - [*] Worker 3 started — PID 358682
+2026-03-27 21:58:36,886 - INFO - [Capture] Sniffing on eth1 — ALL protocols — sharding across 4 workers
+2026-03-27 21:58:58,161 - INFO - [Worker 1] Saved 1109 flows (total: 1109) → /home/kali/IDS_Project/output/flows_dos_20260327_215857_w1_358680.csv
+2026-03-27 21:58:58,169 - INFO - [Worker 3] Saved 1117 flows (total: 1117) → /home/kali/IDS_Project/output/flows_dos_20260327_215857_w3_358682.csv
+2026-03-27 21:58:58,172 - INFO - [Worker 0] Saved 1152 flows (total: 1152) → /home/kali/IDS_Project/output/flows_dos_20260327_215858_w0_358679.csv
+2026-03-27 21:58:58,180 - INFO - [Worker 2] Saved 1169 flows (total: 1169) → /home/kali/IDS_Project/output/flows_dos_20260327_215857_w2_358681.csv
+2026-03-27 21:59:18,253 - INFO - [Worker 0] Saved 830 flows (total: 1982) → /home/kali/IDS_Project/output/flows_dos_20260327_215918_w0_358679.csv
+2026-03-27 21:59:18,289 - INFO - [Worker 1] Saved 768 flows (total: 1877) → /home/kali/IDS_Project/output/flows_dos_20260327_215918_w1_358680.csv
+2026-03-27 21:59:18,338 - INFO - [Worker 2] Saved 814 flows (total: 1983) → /home/kali/IDS_Project/output/flows_dos_20260327_215918_w2_358681.csv
+2026-03-27 21:59:18,418 - INFO - [Worker 3] Saved 797 flows (total: 1914) → /home/kali/IDS_Project/output/flows_dos_20260327_215918_w3_358682.csv
+2026-03-27 21:59:38,719 - INFO - [Worker 1] Saved 1808 flows (total: 3685) → /home/kali/IDS_Project/output/flows_dos_20260327_215938_w1_358680.csv
+2026-03-27 21:59:38,781 - INFO - [Worker 0] Saved 1841 flows (total: 3823) → /home/kali/IDS_Project/output/flows_dos_20260327_215938_w0_358679.csv
+2026-03-27 21:59:38,788 - INFO - [Worker 2] Saved 1797 flows (total: 3780) → /home/kali/IDS_Project/output/flows_dos_20260327_215938_w2_358681.csv
+2026-03-27 21:59:38,888 - INFO - [Worker 3] Saved 1801 flows (total: 3715) → /home/kali/IDS_Project/output/flows_dos_20260327_215938_w3_358682.csv
+2026-03-27 21:59:59,258 - INFO - [Worker 1] Saved 2825 flows (total: 6510) → /home/kali/IDS_Project/output/flows_dos_20260327_215959_w1_358680.csv
+2026-03-27 21:59:59,262 - INFO - [Worker 2] Saved 2857 flows (total: 6637) → /home/kali/IDS_Project/output/flows_dos_20260327_215959_w2_358681.csv
+2026-03-27 21:59:59,286 - INFO - [Worker 0] Saved 2847 flows (total: 6670) → /home/kali/IDS_Project/output/flows_dos_20260327_215959_w0_358679.csv
+2026-03-27 22:00:00,193 - INFO - [Worker 3] Saved 2802 flows (total: 6517) → /home/kali/IDS_Project/output/flows_dos_20260327_220000_w3_358682.csv
+2026-03-27 22:00:20,448 - INFO - [Worker 2] Saved 2960 flows (total: 9597) → /home/kali/IDS_Project/output/flows_dos_20260327_220020_w2_358681.csv
+2026-03-27 22:00:20,453 - INFO - [Worker 1] Saved 2937 flows (total: 9447) → /home/kali/IDS_Project/output/flows_dos_20260327_220020_w1_358680.csv
+2026-03-27 22:00:20,486 - INFO - [Worker 0] Saved 2955 flows (total: 9625) → /home/kali/IDS_Project/output/flows_dos_20260327_220020_w0_358679.csv
+2026-03-27 22:00:21,407 - INFO - [Worker 3] Saved 2971 flows (total: 9488) → /home/kali/IDS_Project/output/flows_dos_20260327_220021_w3_358682.csv
+2026-03-27 22:00:41,260 - INFO - [Worker 0] Saved 64 flows (total: 9689) → /home/kali/IDS_Project/output/flows_dos_20260327_220041_w0_358679.csv
+2026-03-27 22:00:41,366 - INFO - [Worker 1] Saved 83 flows (total: 9530) → /home/kali/IDS_Project/output/flows_dos_20260327_220041_w1_358680.csv
+2026-03-27 22:00:41,386 - INFO - [Worker 2] Saved 63 flows (total: 9660) → /home/kali/IDS_Project/output/flows_dos_20260327_220041_w2_358681.csv
+2026-03-27 22:00:42,343 - INFO - [Worker 3] Saved 72 flows (total: 9560) → /home/kali/IDS_Project/output/flows_dos_20260327_220042_w3_358682.csv
+2026-03-27 22:01:01,607 - INFO - [Worker 2] Saved 1482 flows (total: 11142) → /home/kali/IDS_Project/output/flows_dos_20260327_220101_w2_358681.csv
+2026-03-27 22:01:01,623 - INFO - [Worker 0] Saved 1529 flows (total: 11218) → /home/kali/IDS_Project/output/flows_dos_20260327_220101_w0_358679.csv
+2026-03-27 22:01:01,625 - INFO - [Worker 1] Saved 1548 flows (total: 11078) → /home/kali/IDS_Project/output/flows_dos_20260327_220101_w1_358680.csv
+2026-03-27 22:01:02,589 - INFO - [Worker 3] Saved 1518 flows (total: 11078) → /home/kali/IDS_Project/output/flows_dos_20260327_220102_w3_358682.csv
+2026-03-27 22:03:03,825 - INFO - [Worker 0] Saved 2 flows (total: 11220) → /home/kali/IDS_Project/output/flows_dos_20260327_220303_w0_358679.csv
+2026-03-27 22:03:44,814 - INFO - [Worker 0] Saved 2 flows (total: 11222) → /home/kali/IDS_Project/output/flows_dos_20260327_220344_w0_358679.csv
+2026-03-27 22:04:05,735 - INFO - [Worker 0] Saved 2 flows (total: 11224) → /home/kali/IDS_Project/output/flows_dos_20260327_220405_w0_358679.csv
+2026-03-27 22:04:47,064 - INFO - [Worker 0] Saved 2 flows (total: 11226) → /home/kali/IDS_Project/output/flows_dos_20260327_220447_w0_358679.csv
+2026-03-27 22:05:08,014 - INFO - [Worker 0] Saved 2 flows (total: 11228) → /home/kali/IDS_Project/output/flows_dos_20260327_220508_w0_358679.csv
+2026-03-27 22:05:26,199 - INFO - [Worker 1] Saved 1550 flows (total: 12628) → /home/kali/IDS_Project/output/flows_dos_20260327_220526_w1_358680.csv
+2026-03-27 22:05:28,387 - INFO - [Worker 3] Saved 1734 flows (total: 12812) → /home/kali/IDS_Project/output/flows_dos_20260327_220528_w3_358682.csv
+2026-03-27 22:05:28,387 - INFO - [Worker 2] Saved 1785 flows (total: 12927) → /home/kali/IDS_Project/output/flows_dos_20260327_220528_w2_358681.csv
+2026-03-27 22:05:28,415 - INFO - [Worker 0] Saved 1840 flows (total: 13068) → /home/kali/IDS_Project/output/flows_dos_20260327_220528_w0_358679.csv
+2026-03-27 22:05:46,593 - INFO - [Worker 1] Saved 2184 flows (total: 14812) → /home/kali/IDS_Project/output/flows_dos_20260327_220546_w1_358680.csv
+2026-03-27 22:05:48,568 - INFO - [Worker 2] Saved 2172 flows (total: 15099) → /home/kali/IDS_Project/output/flows_dos_20260327_220548_w2_358681.csv
+2026-03-27 22:05:48,643 - INFO - [Worker 0] Saved 2075 flows (total: 15143) → /home/kali/IDS_Project/output/flows_dos_20260327_220548_w0_358679.csv
+2026-03-27 22:05:48,684 - INFO - [Worker 3] Saved 2032 flows (total: 14844) → /home/kali/IDS_Project/output/flows_dos_20260327_220548_w3_358682.csv
+2026-03-27 22:06:06,774 - INFO - [Worker 1] Saved 1146 flows (total: 15958) → /home/kali/IDS_Project/output/flows_dos_20260327_220606_w1_358680.csv
+2026-03-27 22:06:08,805 - INFO - [Worker 3] Saved 1033 flows (total: 15877) → /home/kali/IDS_Project/output/flows_dos_20260327_220608_w3_358682.csv
+2026-03-27 22:06:08,843 - INFO - [Worker 2] Saved 1084 flows (total: 16183) → /home/kali/IDS_Project/output/flows_dos_20260327_220608_w2_358681.csv
+2026-03-27 22:06:09,013 - INFO - [Worker 0] Saved 992 flows (total: 16135) → /home/kali/IDS_Project/output/flows_dos_20260327_220608_w0_358679.csv
+2026-03-27 22:06:26,820 - INFO - [Worker 1] Saved 7 flows (total: 15965) → /home/kali/IDS_Project/output/flows_dos_20260327_220626_w1_358680.csv
+2026-03-27 22:06:28,820 - INFO - [Worker 3] Saved 6 flows (total: 15883) → /home/kali/IDS_Project/output/flows_dos_20260327_220628_w3_358682.csv
+2026-03-27 22:06:29,823 - INFO - [Worker 0] Saved 9 flows (total: 16144) → /home/kali/IDS_Project/output/flows_dos_20260327_220629_w0_358679.csv
+2026-03-27 22:06:47,708 - INFO - [Worker 1] Saved 11 flows (total: 15976) → /home/kali/IDS_Project/output/flows_dos_20260327_220647_w1_358680.csv
+2026-03-27 22:06:49,752 - INFO - [Worker 3] Saved 19 flows (total: 15902) → /home/kali/IDS_Project/output/flows_dos_20260327_220649_w3_358682.csv
+2026-03-27 22:06:50,097 - INFO - [Worker 0] Saved 2 flows (total: 16146) → /home/kali/IDS_Project/output/flows_dos_20260327_220650_w0_358679.csv
+2026-03-27 22:06:50,668 - INFO - [Worker 2] Saved 4 flows (total: 16187) → /home/kali/IDS_Project/output/flows_dos_20260327_220650_w2_358681.csv
+2026-03-27 22:07:08,555 - INFO - [Worker 1] Saved 374 flows (total: 16350) → /home/kali/IDS_Project/output/flows_dos_20260327_220708_w1_358680.csv
+2026-03-27 22:07:09,794 - INFO - [Worker 3] Saved 385 flows (total: 16287) → /home/kali/IDS_Project/output/flows_dos_20260327_220709_w3_358682.csv
+2026-03-27 22:07:10,159 - INFO - [Worker 0] Saved 391 flows (total: 16537) → /home/kali/IDS_Project/output/flows_dos_20260327_220710_w0_358679.csv
+2026-03-27 22:07:10,800 - INFO - [Worker 2] Saved 386 flows (total: 16573) → /home/kali/IDS_Project/output/flows_dos_20260327_220710_w2_358681.csv

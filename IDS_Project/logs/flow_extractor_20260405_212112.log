@@ -1,0 +1,67 @@
+2026-04-05 21:21:13,004 - INFO - [*] Whitelist loaded: {'192.168.10.20', '192.168.10.1', '192.168.10.50'}
+2026-04-05 21:21:13,006 - INFO - [*] PHANTOM IDS v3 — 60-feature pipeline + DoS detection
+2026-04-05 21:21:13,006 - INFO - [*] Interface : eth1
+2026-04-05 21:21:13,006 - INFO - [*] Workers   : 4
+2026-04-05 21:21:13,006 - INFO - [*] Detectors : ENTROPY_DROP, BURST_FLOOD, SYN_IMBALANCE
+2026-04-05 21:21:13,006 - INFO - [*] Whitelist : {'192.168.10.20', '192.168.10.1', '192.168.10.50'}
+2026-04-05 21:21:13,006 - INFO - [*] Features  : 50 ML columns
+2026-04-05 21:21:13,017 - INFO - [*] Worker 0 started — PID 7866
+2026-04-05 21:21:13,019 - INFO - [Worker 0] Started — PID 7866 — mode: LIVE
+2026-04-05 21:21:13,024 - INFO - [*] Worker 1 started — PID 7867
+2026-04-05 21:21:13,030 - INFO - [*] Worker 2 started — PID 7869
+2026-04-05 21:21:13,037 - INFO - [*] Worker 3 started — PID 7870
+2026-04-05 21:21:13,038 - INFO - [Capture] Sniffing on eth1 — ALL protocols + DoS detection
+2026-04-05 21:21:13,045 - INFO - [Worker 1] Started — PID 7867 — mode: LIVE
+2026-04-05 21:21:13,053 - INFO - [Worker 2] Started — PID 7869 — mode: LIVE
+2026-04-05 21:21:13,053 - INFO - [Worker 3] Started — PID 7870 — mode: LIVE
+2026-04-05 21:25:54,024 - INFO - [Worker 1] Saved 10 flows (total: 10)
+2026-04-05 21:25:54,024 - INFO - [Worker 0] Saved 2 flows (total: 2)
+2026-04-05 21:26:58,501 - INFO - [Worker 0] Saved 2 flows (total: 4)
+2026-04-05 21:26:58,538 - INFO - [Worker 2] Saved 1 flows (total: 1)
+2026-04-05 21:26:58,538 - INFO - [Worker 3] Saved 1 flows (total: 1)
+2026-04-05 21:27:06,821 - INFO - [Worker 3] Saved 1 flows (total: 2)
+2026-04-05 21:27:06,970 - INFO - [Worker 2] Saved 7 flows (total: 8)
+2026-04-05 21:27:06,979 - INFO - [Worker 1] Saved 1 flows (total: 11)
+2026-04-05 21:27:07,084 - INFO - [Worker 0] Saved 8 flows (total: 12)
+2026-04-05 21:27:15,053 - INFO - [Worker 2] Saved 11 flows (total: 19)
+2026-04-05 21:27:15,344 - INFO - [Worker 1] Saved 9 flows (total: 20)
+2026-04-05 21:27:15,463 - INFO - [Worker 3] Saved 1 flows (total: 3)
+2026-04-05 21:27:15,974 - INFO - [Worker 0] Saved 7 flows (total: 19)
+2026-04-05 21:27:23,166 - INFO - [Worker 2] Saved 5 flows (total: 24)
+2026-04-05 21:27:23,678 - INFO - [Worker 3] Saved 5 flows (total: 8)
+2026-04-05 21:27:24,269 - INFO - [Worker 1] Saved 13 flows (total: 33)
+2026-04-05 21:27:24,805 - INFO - [Worker 0] Saved 1 flows (total: 20)
+2026-04-05 21:27:31,561 - INFO - [Worker 2] Saved 10 flows (total: 34)
+2026-04-05 21:27:32,460 - INFO - [Worker 1] Saved 6 flows (total: 39)
+2026-04-05 21:27:32,580 - INFO - [Worker 3] Saved 8 flows (total: 16)
+2026-04-05 21:27:33,568 - INFO - [Worker 0] Saved 4 flows (total: 24)
+2026-04-05 21:27:39,654 - INFO - [Worker 2] Saved 2 flows (total: 36)
+2026-04-05 21:27:40,862 - INFO - [Worker 3] Saved 2 flows (total: 18)
+2026-04-05 21:27:41,968 - INFO - [Worker 0] Saved 5 flows (total: 29)
+2026-04-05 21:28:30,401 - INFO - [Worker 0] Saved 52 flows (total: 81)
+2026-04-05 21:28:36,318 - INFO - [Worker 2] Saved 72 flows (total: 108)
+2026-04-05 21:28:37,327 - INFO - [Worker 3] Saved 60 flows (total: 78)
+2026-04-05 21:28:37,329 - INFO - [Worker 1] Saved 76 flows (total: 115)
+2026-04-05 21:28:39,319 - INFO - [Worker 0] Saved 27 flows (total: 108)
+2026-04-05 21:29:28,188 - INFO - [Worker 0] Saved 1 flows (total: 109)
+2026-04-05 21:29:36,201 - INFO - [Worker 0] Saved 1 flows (total: 110)
+2026-04-05 21:29:44,210 - INFO - [Worker 0] Saved 1 flows (total: 111)
+2026-04-05 21:29:52,221 - INFO - [Worker 0] Saved 1 flows (total: 112)
+2026-04-05 21:30:08,979 - INFO - [Worker 0] Saved 1 flows (total: 113)
+2026-04-05 21:30:17,979 - INFO - [Worker 0] Saved 1 flows (total: 114)
+2026-04-05 21:30:42,588 - INFO - [Worker 0] Saved 2 flows (total: 116)
+2026-04-05 21:30:50,709 - INFO - [Worker 0] Saved 2 flows (total: 118)
+2026-04-05 21:31:11,774 - INFO - [Worker 1] Saved 10 flows (total: 125)
+2026-04-05 21:31:30,893 - INFO - [Worker 0] Saved 2 flows (total: 120)
+2026-04-05 21:35:16,227 - INFO - [Worker 0] Saved 1 flows (total: 121)
+2026-04-05 21:35:25,224 - INFO - [Worker 0] Saved 1 flows (total: 122)
+2026-04-05 21:35:34,230 - INFO - [Worker 0] Saved 1 flows (total: 123)
+2026-04-05 21:35:43,217 - INFO - [Worker 0] Saved 1 flows (total: 124)
+2026-04-05 21:35:51,233 - INFO - [Worker 0] Saved 1 flows (total: 125)
+2026-04-05 21:35:59,253 - INFO - [Worker 0] Saved 1 flows (total: 126)
+2026-04-05 21:36:07,267 - INFO - [Worker 0] Saved 1 flows (total: 127)
+2026-04-05 21:36:15,277 - INFO - [Worker 0] Saved 1 flows (total: 128)
+2026-04-05 21:36:23,288 - INFO - [Worker 0] Saved 1 flows (total: 129)
+2026-04-05 21:36:32,288 - INFO - [Worker 0] Saved 1 flows (total: 130)
+2026-04-05 21:36:40,295 - INFO - [Worker 0] Saved 1 flows (total: 131)
+2026-04-05 21:36:49,296 - INFO - [Worker 0] Saved 1 flows (total: 132)

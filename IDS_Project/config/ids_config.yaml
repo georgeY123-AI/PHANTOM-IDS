@@ -1,0 +1,44 @@
+network:
+  capture_interface: eth1
+  bridge_interface: br0
+  ids_ip: 192.168.10.50
+  gateway_ip: 192.168.10.1
+  victim_ip: 192.168.10.20
+  attacker_ip: 192.168.10.10
+  subnet: 192.168.10.0/24
+mode:
+  current_mode: ips
+ips_blocker:
+  chain: FORWARD
+  interface: br0
+  block_duration: 300
+  min_severity: HIGH
+  whitelist_file: /home/kali/IDS_Project/db/whitelist.txt
+  blocklist_file: /home/kali/IDS_Project/db/active_blocks.json
+  max_blocks: 500
+model:
+  model_path: /home/kali/IDS_Project/models/lightgbm_pipeline.pkl
+  ml_api_port: 5001
+  features: 50
+  label_map:
+    0: NORMAL
+    1: BRUTE
+    2: RECON
+    3: DOS
+    4: ARP_SPOOF
+dashboard:
+  port: 5000
+  detection_panel: dos_only
+signature_engine:
+  docker_compose: /home/kali/IDS_Project/signature_engine/docker-compose.yml
+  capture_interface: eth1
+  ml_endpoint: http://localhost:5001/predict
+  dashboard_endpoint: http://localhost:5000
+  ml_window_seconds: 8
+paths:
+  project_root: /home/kali/IDS_Project
+  output_dir: /home/kali/IDS_Project/output
+  log_dir: /home/kali/IDS_Project/logs
+  model_dir: /home/kali/IDS_Project/models
+  config_dir: /home/kali/IDS_Project/config
+  db_dir: /home/kali/IDS_Project/db

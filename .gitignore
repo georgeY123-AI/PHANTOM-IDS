@@ -1,0 +1,15 @@
+# Logs
+*.log
+logs/
+
+# ML / data
+*.pt
+*.pth
+*.zip
+data/
+models/
+
+# System
+__pycache__/
+
+IDS_Project/signature_engine/logs/

@@ -1,0 +1,27 @@
+2026-04-05 17:16:07,744 - INFO - [*] Whitelist loaded: {'192.168.10.1', '192.168.10.20', '192.168.10.50'}
+2026-04-05 17:16:07,744 - INFO - [*] PHANTOM IDS v3 — 60-feature pipeline + DoS detection
+2026-04-05 17:16:07,744 - INFO - [*] Interface : eth1
+2026-04-05 17:16:07,745 - INFO - [*] Workers   : 4
+2026-04-05 17:16:07,745 - INFO - [*] Detectors : ENTROPY_DROP, BURST_FLOOD, SYN_IMBALANCE
+2026-04-05 17:16:07,745 - INFO - [*] Whitelist : {'192.168.10.1', '192.168.10.20', '192.168.10.50'}
+2026-04-05 17:16:07,745 - INFO - [*] Features  : 50 ML columns
+2026-04-05 17:16:07,761 - INFO - [*] Worker 0 started — PID 41942
+2026-04-05 17:16:07,762 - INFO - [Worker 0] Started — PID 41942 — mode: LIVE
+2026-04-05 17:16:07,763 - INFO - [*] Worker 1 started — PID 41943
+2026-04-05 17:16:07,764 - INFO - [Worker 1] Started — PID 41943 — mode: LIVE
+2026-04-05 17:16:07,766 - INFO - [*] Worker 2 started — PID 41944
+2026-04-05 17:16:07,767 - INFO - [Worker 2] Started — PID 41944 — mode: LIVE
+2026-04-05 17:16:07,768 - INFO - [*] Worker 3 started — PID 41945
+2026-04-05 17:16:07,768 - INFO - [Capture] Sniffing on eth1 — ALL protocols + DoS detection
+2026-04-05 17:16:07,769 - INFO - [Worker 3] Started — PID 41945 — mode: LIVE
+2026-04-05 17:19:05,044 - INFO - [Worker 1] Saved 6 flows (total: 6)
+2026-04-05 17:19:12,267 - INFO - [Worker 0] Saved 2 flows (total: 2)
+2026-04-05 17:19:38,171 - INFO - [Worker 1] Saved 6 flows (total: 12)
+2026-04-05 17:19:45,184 - INFO - [Worker 0] Saved 2 flows (total: 4)
+2026-04-05 17:19:53,820 - INFO - [Worker 0] Saved 1 flows (total: 5)
+2026-04-05 17:19:54,776 - INFO - [Worker 3] Saved 1 flows (total: 1)
+2026-04-05 17:20:10,756 - INFO - [Worker 1] Saved 1 flows (total: 13)
+2026-04-05 17:20:25,797 - INFO - [Worker 2] Saved 3 flows (total: 3)
+2026-04-05 17:20:26,382 - INFO - [Worker 0] Saved 2 flows (total: 7)
+2026-04-05 17:20:27,326 - INFO - [Worker 1] Saved 2 flows (total: 15)
+2026-04-05 17:20:27,702 - INFO - [Worker 3] Saved 1 flows (total: 2)

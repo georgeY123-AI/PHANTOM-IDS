@@ -40,7 +40,7 @@
 </div>
 
 <!-- DEMO VIDEO SECTION -->
-## 🎬 Live Demo
+## 🎬 Live Demoo
 
 <div align="center">
 

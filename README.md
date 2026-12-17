@@ -64,12 +64,23 @@ The system goes far beyond a typical research prototype: automatic IP blocking v
 
 ## ✨ Key Features
 
-### 🔴 Dual Detection Engines
+<div align="center">
 
-- **< 1 ms:** `.NET 8` Snort signature engine, per packet
-- **8 s windows:** `LightGBM` ML flow classifier
-- Both run **simultaneously** and independently
-- Signature hits clear the ML buffer for fresh detection
+| ⚡ Dual Engines | 🧬 5 Classes | 🛡️ Layered Defense | 🚫 Auto-Blocking |
+|:--:|:--:|:--:|:--:|
+| Signature + ML | Normal + 4 attacks | SYN · ACK · Fragment | IDS ↔ IPS toggle |
+
+</div>
+
+### ⚡ Dual Detection Engines
+
+| | 🎯 Signature Engine | 🧠 ML Engine |
+|:--|:--|:--|
+| **Technology** | `.NET 8` + Snort rules | `LightGBM` flow classifier |
+| **Speed** | < 1 ms | 8 s windows |
+| **Scope** | Per packet | Per flow window |
+
+Both engines run **simultaneously** and independently. A signature hit clears the ML buffer for fresh detection.
 
 ### 🧬 5 Attack Classes
 
@@ -83,19 +94,24 @@ The system goes far beyond a typical research prototype: automatic IP blocking v
 
 ### 🛡️ Multi-Layer Detection
 
-| Detector | Methods |
+| Detector | What it checks |
 |:--|:--|
-| **SYN Flood** | `SRC_RATE`, `PORT_RATE`, `HALF_OPEN`, `ADAPTIVE` |
-| **ACK Attack** | `ACK_FLOOD`, `ACK_SCAN`, `FLAG_ANOMALY` |
-| **Fragment Analyzer** | `FRAG_TINY`, `OVERLAP` (Teardrop), `FRAG_FLOOD`, `TIMEOUT` |
-| **Adaptive Z-Score** | Learns a baseline and flags N-sigma deviations |
+| 🌊 **SYN Flood** | `SRC_RATE` `PORT_RATE` `HALF_OPEN` `ADAPTIVE` |
+| 📨 **ACK Attack** | `ACK_FLOOD` `ACK_SCAN` `FLAG_ANOMALY` |
+| 🧩 **Fragment Analyzer** | `FRAG_TINY` `OVERLAP` (Teardrop) `FRAG_FLOOD` `TIMEOUT` |
+| 📈 **Adaptive Z-Score** | Learns a baseline and flags N-sigma deviations |
 
 ### 🚫 IPS Auto-Blocking
 
-- Automatic `iptables FORWARD DROP` on HIGH/CRITICAL alerts
-- Configurable auto-unblock TTL (default 300 s)
-- Whitelist protection for trusted IPs
-- REST API and dashboard toggle for IDS ↔ IPS mode
+```mermaid
+flowchart LR
+    A["🚨 HIGH / CRITICAL<br/>alert"] --> W{"Trusted IP?"}
+    W -- "No, IPS mode" --> B["⛔ iptables<br/>FORWARD DROP"]
+    W -- "Yes" --> K["✅ Not blocked"]
+    B --> U["⏱️ Auto-unblock<br/>default 300 s"]
+```
+
+Switch between **IDS** and **IPS** from the dashboard toggle or the REST API.
 
 ---
 

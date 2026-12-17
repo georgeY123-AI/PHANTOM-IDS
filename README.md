@@ -465,7 +465,7 @@ The full documentation covers every component, every design decision, every debu
 
 </div>
 
-- Complete 60-feature schema with derivation rationale for each feature
+- Complet 60-feature schema with derivation rationale for each feature
 - ARP spoofing ε₁/ε₂ mathematical proof of distribution preservation
 - CIC-2023 external dataset integration methodology
 - REaLTabFormer + TabularARGN synthetic augmentation debugging log
